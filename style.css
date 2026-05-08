@@ -1,0 +1,656 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+body{
+    background-color: black;
+    overflow-x: hidden;
+    color: white;
+}
+.main{
+    min-height: 100vh;
+}
+.spotify-navbar{
+    background-color: black;
+    z-index: 1000;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    height: 57px;
+    width: 100%;
+}
+
+.navbar_1{
+    display: flex;
+}
+.logo img{
+    height: 2rem;
+    width: 2rem;
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+.home{
+    border-radius: 100%;
+    background-color: #1f1f1f;
+    height: 47px;
+    width: 62px;
+    margin-left: 1.5rem;
+    margin-top: 0.6rem;
+    transition: transform 0.4s ease;
+}
+.home button{
+    margin-top: 0.5rem;
+    margin-left: 0.7rem;
+    font-size: 23px;
+    border: none;
+    background-color: transparent;
+    color: white;
+}
+.home:hover{
+    transform: scale(1.05);
+    background-color: #272525;
+    cursor: pointer;
+}
+.searchbar{
+    border-radius: 50px;
+    background-color: #1f1f1f;
+    height: 47px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0.6rem 0 0 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    transition: box-shadow 0.4s ease;
+}
+.searchbar:hover{
+    box-shadow: inset 0 0 3px #878585;
+    background-color: #2f2e2e;
+}
+.searchbar button{
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 22px;
+    margin-left: 0.9rem;
+    margin-top: 0.6rem;
+    opacity: 0.7;
+}
+.searchbar button:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    opacity: 1;
+}
+.input{
+    flex: 1;
+}
+.input input{
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-right: 9rem;
+    margin-top: 0.9rem;
+}
+.line1{
+    margin-top: 0.8rem;
+    height: 50%;
+    border-right: 1px solid white;
+    opacity: 0.4;
+}
+.open_folder button{
+    font-size: 22px;
+    margin-right: 0.9rem;
+}
+.open_folder i{
+    transition: transform 0.4s ease;
+}
+.open_folder i:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+.navbar_2{
+    display: flex;
+    align-items: center;
+}
+.btn button{
+    color: white;
+    border-radius: 50px;
+    height: 47px;
+    width: 70px;
+    border: none;
+    background-color: transparent;
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    opacity: 0.7;
+    font-weight: 650;
+    transition: transform 0.6s ease;
+}
+.btn button:hover{
+    opacity: 1;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.line2{
+    margin: 0.6rem 1rem 0 1.5rem;
+    height: 40%;
+    border-left: 2px solid white;
+}
+.navbar_2 a{
+    text-decoration: none;
+    background-color: transparent;
+    color: white;
+    opacity: 0.7;
+    margin-top: 0.6rem;
+    margin-left: 1rem;
+    font-size: 0.95rem;
+}
+.navbar_2 a:hover{
+    opacity: 1;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.install{
+    margin-left: 0.25rem;
+    font-weight: 600;
+    font-size: 0.82rem;
+}
+.btn1 button{
+    font-weight: 600;
+    border-radius: 50px;
+    height: 47px;
+    width: 90px;
+    margin-top: 0.6rem;
+    font-size: 0.82rem;
+    border: none;
+    background-color: transparent;
+    color: white;
+    opacity: 0.7;
+}
+.btn1 button:hover{
+    opacity: 1;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.btn2 button{
+    border-radius: 50px;
+    height: 47px;
+    width: 110px;
+    margin-top: 0.6rem;
+    margin-right: 0.5rem;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border: none;
+}
+.btn2 button:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+}
+.middlebar{
+    display: flex;  
+}
+.left_sidebar{
+    background-color: #121212;
+    height: calc(100vh - 145px);
+    width: 25%;
+    min-width: 250px;
+    border-radius: 0.5rem;
+    margin: 0.5rem;
+}
+.left_header{
+    display: flex;
+    padding: 1rem;
+    justify-content: space-between;
+}
+.left_header1 h1{
+    margin-top: 10px;
+    font-size: 0.95rem;
+    font-weight: 650;
+    color: white;
+}
+.left_header2 button{
+    border-radius: 20px;
+    height: 2.3rem;
+    width: 6.5rem;
+    border: none;
+    background-color: #1f1f1f;
+    color: white;
+    opacity: 1;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+.left_header2 button:hover{
+    opacity: 1;
+    cursor: pointer;
+    background-color: #252525;
+}
+.left_header2 button i{
+    font-size: 1.1rem;
+    font-weight: 80;
+    opacity: 0.6;
+    padding-right: 9px;
+}
+.left_middle {
+    position: relative;
+    height: 300px;
+    overflow-y: hidden; 
+    scrollbar-gutter: stable; 
+}
+.left_middle:hover {
+    overflow-y: auto; 
+}
+.left_middle::-webkit-scrollbar {
+    width: 11px;
+}
+.left_middle::-webkit-scrollbar-thumb {
+    background: transparent; 
+}
+.left_middle:hover::-webkit-scrollbar-thumb {
+    background: rgba(200, 200, 200, 0.4); 
+}
+.left_middle1{
+    background-color: #1f1f1f;
+    height: 8rem;
+    border-radius: 0.50rem;
+    margin: 1.5rem 0 0 0.50rem;
+    padding: 1rem 0 0 1.2rem;
+}
+.left1{
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: white;
+}
+.left2{
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: white;
+}
+.left_middlebtn button{
+    background-color: white;
+    border: none;
+    border-radius: 100px;
+    padding: 0.25rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 750;
+    margin-top: 1rem;
+    height: 2rem;
+    width: fit-content;
+}
+.left_sidebar_footer{
+    margin: 2rem 1.5rem 1.8rem 1.5rem;
+    justify-content: flex-end;
+    z-index: 10;
+}
+.left_sidebar_footer2{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px 10px; 
+    max-width: 400px; 
+}
+.left_sidebar_footer2 a{
+    font-size: 0.7rem;
+    text-decoration: none;
+    color: white;
+    opacity: 0.8;
+}
+.middle_cookie{
+    margin: 1rem 0 1rem 0;
+}
+.middle_cookie a{
+    text-decoration: none;
+    color: white;
+    font-weight: 520;
+    font-size: 0.75rem;
+}
+.left_sidebar_footerbtn button{
+    margin: 1rem 0 1rem 0;
+    border-radius: 50px;
+    height: 30px;
+    width: 100px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+.left_sidebar_footerbtn i{
+    margin-right: 0.5rem;
+}
+.mainveiw{
+    position: relative;
+    height: calc(100vh - 145px);
+    background-image: linear-gradient(to top, #121212 80%, #212121 89%);
+    flex: 1;
+    border-radius: 0.5rem;
+    overflow-x: hidden;
+    scrollbar-gutter: stable; 
+    margin: 0.5rem 0.5rem 0.5rem 0;
+}
+.mainveiw:hover {
+    overflow-y: auto; 
+}
+.mainveiw::-webkit-scrollbar {
+    width: 12px;
+}
+.mainveiw::-webkit-scrollbar-thumb {
+    background: transparent; 
+}
+.mainveiw:hover::-webkit-scrollbar-thumb {
+    background: rgba(200, 200, 200, 0.4); 
+}
+.alb_heading{
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 2rem 0.5rem 2rem;
+}
+.alb_h1 a{
+    font-size: 1.4rem;
+    font-weight: 750;
+    text-decoration: none;
+    color: white;
+}
+.alb_h1 a:hover{
+    text-decoration: underline;
+}
+.show-1 a{
+    text-decoration: none;
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 650;
+    opacity: 0.7;
+}
+.show-1 a:hover{
+    text-decoration: underline;
+}
+.musics{
+    display: flex;
+    overflow-x: auto;
+    padding-left: 1.5rem;
+    scroll-behavior: smooth;
+}
+.musics::-webkit-scrollbar {
+    height: 1px;
+}
+.musics::-webkit-scrollbar-thumb {
+    background: transparent;
+}
+.musicbar{
+    width: 175px;
+    min-width: 175px;
+    border-radius: 0.5rem;
+    padding: 0.7rem 0.7rem 0.7rem 0.7rem;
+}
+.musicbar:hover{
+    background-color: #1f1f1f;
+}
+.musimg{
+    position: relative;
+}
+.card-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover; 
+    border-radius: 0.5rem;
+}
+.card-img1 {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.musbtn button{
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    top: auto;
+    left: auto;
+    opacity: 0;
+}
+.musicbar:hover .musbtn button{
+    opacity: 1;
+}
+.musbtn button img{
+    height: 50px;
+    width: 50px;
+}
+.mus_name{
+    width: 175px;
+}
+.musname,.m_name,.m_name1{
+    padding-top: 0.3rem;
+}
+.musname a{
+    text-decoration: none;
+    font-size: 0.8rem;
+    color: white;
+    font-weight: 700;
+}
+.musname a:hover{
+    text-decoration: underline;
+}
+.m_name a{
+    text-decoration: none;
+    color: white;
+    font-size: 0.7rem;
+    opacity: 0.7;
+}
+.m_name1 p{
+    font-size: 0.7rem;
+    opacity: 0.7;
+}
+.m_name p{
+    font-size: 0.7rem;
+    opacity: 0.7;  
+    padding-top: 0.5rem;
+}
+.m_name a:hover{
+    text-decoration: underline;
+}
+.mvfooter{
+    margin: 4rem 1.5rem 2rem 2rem;
+}
+.spotify-hr{
+    opacity: 0.2;
+}
+.mvfooter2{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0 0 2rem;
+}
+.mvfooter3{
+    display: flex;
+}
+.mvfooter4{
+    padding: 3rem 5rem 2rem 0;
+}
+.mvfooter4 p{
+    font-size: 0.95rem;
+    font-weight: 650;
+}
+.mvfooter4 ul li{
+   list-style: none;
+   margin-bottom: 0.7rem;
+}
+.mvfooter4 a{
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: white;
+    opacity: 0.7;
+}
+.mvfooter4 a:hover{
+    text-decoration: underline;
+}
+.mvfooter5{
+    display: flex;
+    padding: 3rem 0 3rem 0;
+}
+.mvfooter6{
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    background-color: #212121;
+    margin-left: 1rem;
+}
+.mvfooter6 a{
+    font-size: 1.02rem;
+    color: white;
+    margin-left: 0.80rem;
+}
+.mvfooter6 a i{
+    padding-top: 0.76rem;
+}
+.mvfooter6:hover{
+    box-shadow: inset 0 0 50px #878585;
+}
+.mvfooter7{
+    margin: 3rem 0 1rem 0;
+    font-size: 0.8rem;
+    font-weight: 500;
+    opacity: 0.5;
+}
+.footerbar{
+    background-image: linear-gradient(to right, #af2896, #509bf5);
+    position: fixed;
+    bottom: 0;
+    height: 38px;
+    left: 0;
+    right: 0;
+    width: auto;
+    display: flex;
+    border-radius: 0.5rem;
+    justify-content: space-between;
+    margin: 0.5rem 0.5rem 0.5rem 0.5rem;
+    padding: 0.7rem 1rem 1rem 1rem;
+}
+.fbar1 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+.fbar2{
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.footerbtn button{
+    border-radius: 50px;
+    height: 45px;
+    width: 150px;
+    margin-right: 0.5rem;
+    font-weight: bold;
+    font-size: 0.90rem;
+    border: none;
+}
+@media (max-width:994px) {
+
+    .spotify-navbar {
+        height: 50px;
+        width: 100%;
+        margin: 0 1rem 0 0.5rem;
+    }
+    .logo img{
+        height: 1.5rem;
+        width: 1.5rem;
+        margin-left: 0;
+    }
+    .searchbar{
+        height: 35px;
+        width: 200px;
+        max-width: 500px;
+    }
+    .searchbar button{
+        font-size: 16px;
+    }
+    .input input{
+        width: 160px;
+        font-size: 0.7rem;
+        font-weight: 600;
+    }
+    .home, .open_folder button, .line1, .btn, .line2, .left_sidebar, .spotify-hr, .mvfooter3, .footerbar{
+        display: none;
+    }
+    .btn1 button{
+        height: 35px;
+        width: 80px;
+        font-size: 0.7rem;
+    }
+    .btn2 button{
+        height: 35px;
+        width: 80px;
+        font-size: 0.7rem;
+    }
+    .navbar_2 a{
+        display: flex;
+        font-size: 0.75rem;
+        margin-left: 0;
+    }
+    .install{
+        font-size: 0.7rem;
+    }
+    .mainveiw{
+        height: 100%;
+        width: 100%;
+        margin: 0.5rem;
+    }
+    .alb_h1 a{
+        font-size: 1rem;
+    }
+    .show-1 a{
+        font-size: 0.8rem;
+    }
+    .musics {
+        overflow-x: auto;
+    }
+    .musicbar{
+        width: 140px;
+        min-width: 140px;
+    }
+    .card-img,
+    .card-img1 {
+        height: 140px;
+    }
+    .musbtn button img{
+        height: 40px;
+        width: 40px;
+    }
+    .mus_name{
+        width: 140px;
+    }
+    .musname a{
+        font-size: 0.7rem;
+    }
+    .m_name a, .m_name1 p, .m_name p{
+        font-size: 0.6rem;
+    }
+    .mvfooter{
+        margin: 0;
+    }
+    .mvfooter2{
+        padding: 0;
+        justify-self: center;
+    }
+    .mvfooter5{
+        padding: 1rem 0 0 0;
+    }
+    .mvfooter6{
+        height: 30px;
+        width: 30px;
+    }
+    .mvfooter6 a{
+        font-size: 0.8rem;
+        color: white;
+        margin-left: 0;
+    }
+    .mvfooter6 a i{
+        padding-top: 0.5rem;
+        padding-left: 0.6rem;
+    }
+    .mvfooter7{
+        margin: 1rem 0 2rem 0;
+        justify-self: center;
+        font-size: 0.6rem;
+    }    
+}
